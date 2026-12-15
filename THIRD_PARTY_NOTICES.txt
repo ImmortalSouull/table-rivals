@@ -1,0 +1,16 @@
+THIRD-PARTY NOTICES - Table Rivals (a fan-made Versus mode for Gamble With Your Friends)
+
+The player package includes the following components made by others. They are shipped unmodified and remain under
+their own licenses; Table Rivals' own license (LICENSE, all rights reserved) does not cover them.
+
+- BepInEx 5.4.23.5 - https://github.com/BepInEx/BepInEx - LGPL-2.1
+  (BepInEx\core: BepInEx.dll, BepInEx.Preloader.dll, BepInEx.Harmony.dll, HarmonyXInterop.dll)
+- HarmonyX (0Harmony.dll, 0Harmony20.dll) - https://github.com/BepInEx/HarmonyX - MIT
+- MonoMod (MonoMod.RuntimeDetour.dll, MonoMod.Utils.dll) - https://github.com/MonoMod/MonoMod - MIT
+- Mono.Cecil (Mono.Cecil*.dll) - https://github.com/jbevain/cecil - MIT
+- Unity Doorstop (winhttp.dll, doorstop_config.ini, .doorstop_version) - https://github.com/NeighTools/UnityDoorstop - LGPL-2.1
+
+Source code and license texts of these components are available at the links above.
+
+Table Rivals itself: Copyright (c) 2026 ImmortalSouull. All rights reserved. See LICENSE.
+Gamble With Your Friends and its assets belong to their owners; this package contains no game files.

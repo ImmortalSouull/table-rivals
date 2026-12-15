@@ -1,0 +1,84 @@
+# Table Rivals
+
+**Fanowski tryb Versus do Gamble With Your Friends.**  
+[English](README.md) | [Русский](README.ru.md) | Polski
+
+> **Mod fanowski.** To nie jest oficjalna aktualizacja gry; TENSTACK ani twórcy Gamble With Your Friends go nie
+> zrobili, nie zatwierdzili i nie wspierają.  
+> **Mod musi mieć każdy gracz** (ta sama wersja). **Tryb Versus włącza host w menu F7.**  
+> **Otwarta beta (0.4.0):** testowane z 2-4 graczami w sieci lokalnej (kopie gry na jednym PC). Gry przez zwykłe
+> lobby Steam **jeszcze nie testowano** - jeśli spróbujecie, dajcie znać, jak poszło
+> ([issues](https://github.com/ImmortalSouull/table-rivals/issues) albo komentarze na Nexus Mods).
+
+Przyjaciele nie są już drużyną. Wszyscy zaczynają z tymi samymi pieniędzmi, a wzbogacić się można tylko wygrywając je
+od siebie nawzajem: pojedynki przy stołach kasyna, otwarte stoły ze stawką na tabliczce, pożyczki, lombard, prace
+dorywcze i windykator, który zawsze wraca.
+
+## Pobieranie
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.4.0.zip` (także na Nexus Mods).
+To repozytorium zawiera tylko dokumentację; kod moda jest zamknięty.
+
+## Co zawiera
+- **Tryb Versus**: host wciska F7, wybiera zasady, Enter - każdy dostaje własny portfel.
+- **12 pojedynków gracz kontra gracz**: rzut monetą, wyżej/niżej, blackjack, pojedynek na rewolwery (każdy strzał
+  droższy), kości kłamcy, Texas hold'em, warcaby (zasady angielskie lub rosyjskie), szachy (blitz 5 minut) i trzy
+  pojedynki na refleks: szybki strzał, reakcja (wciśnij, gdy odkryje się wywołana karta) i „złap kość”.
+  Pojedynki toczą się przy prawdziwym stole kasyna: karty, kości, rewolwer, plansza i figury szachowe z samej gry
+  pojawiają się na suknie.
+- **Wyzwania**: patrzysz na gracza, G, wybierasz grę i stawkę. Przyjmuje, odmawia albo podbija (x2).
+  Kilka odmów za darmo, potem odmowa kosztuje karę.
+- **Otwarte stoły** ze stawką na tabliczce; **poker do 6 osób** przy stołach pokerowych kasyna.
+- **Stoły treningowe**: każdy pojedynek z botem za darmo (łatwy / normalny / sprytny) z podpowiedzią zasad.
+- **Gry przeciw kasynu**: ruletka europejska i craps.
+- **Zakłady**: na wyścig kaczek przeciw innym graczom i na pojedynki przyjaciół (20 sekund na zakład).
+- **Turnieje**: host wybiera grę i wpisowe; drabinka rozgrywa się sama, zwycięzca zabiera wpisowe.
+- **Wydarzenia kasyna**: jedno dziennie - happy hour, łagodny lichwiarz, podwójne kontrakty albo jackpot.
+- **Lichwiarz i lombard** (L): pożyczka (oprocentowanie ustala host) albo zastaw przedmiotów - wykupić je może każdy.
+- **Windykator**: gdy dług się podwoi, przychodzi po swoje. Nie masz nic do oddania - **odpadasz**: latasz jako duch,
+  obstawiasz chwałę na żywych i możesz ich straszyć.
+- **Prace dorywcze**: rozładunek skrzyń, sprzątanie, podawanie drinków gościom kasyna. **Znaleziska** do sprzedania.
+- **Kradzież**: przewróć rywala kijem kasyna i zabierz 10% jego gotówki (host może to wyłączyć).
+- **Bonusy startowe**, **dzienny zasiłek** (najbiedniejsi dostają podwójnie), **kontrakty dnia**, **osiągnięcia**.
+- **Jak się kończy (wybiera host)**: domyślnie wygrywa **najbogatszy po 2 dniach**; host może ustawić więcej dni,
+  wyścig do celu albo „ostatni w grze”.
+- **Tryb kamery (F8)** do nagrań. **7 języków**: angielski, rosyjski, polski, niemiecki, hiszpański, portugalski
+  (Brazylia), chiński (uproszczony) - mod używa języka gry.
+
+## Instalacja
+1. Zamknij grę.
+2. Rozpakuj archiwum i uruchom **install.bat**. Sam znajdzie grę w Steam i zainstaluje BepInEx 5 oraz mod.
+3. Instaluje **każdy gracz** (ta sama wersja). Gdy wersje się różnią, mod ostrzeże.
+
+Odinstalowanie: **uninstall.bat**.
+
+## Sterowanie
+| Klawisz | Co robi |
+|---|---|
+| F7 (host) | menu Versus: pieniądze, warcaby, odmowy, warunek wygranej, dni / cel, odsetki, zasiłek, kontrakty, wydarzenia, kradzieże, turniej; Enter = start / stop |
+| G na gracza | wyzwanie na pojedynek |
+| Y / N / Shift+R | przyjmij / odmów / podbij x2 |
+| 1-5 | ruchy w pojedynku; widzowie: zakład na gracza; duchy: zakłady o chwałę |
+| G na stół kasyna | trening z botem / otwórz swój stół / usiądź przy cudzym / gry przeciw kasynu |
+| G na wyścig kaczek | zakład przeciw innym graczom na następny wyścig |
+| L | lichwiarz, lombard, sprzedaż znalezisk |
+| G przy skrzyni / bałaganie / barze / znalezisku | prace dorywcze, podniesienie znaleziska |
+| G na przewróconego gracza | zabierz 10% jego gotówki |
+| F8 | tryb kamery |
+
+## Warto wiedzieć
+- Limit (quota) samej gry nadal obowiązuje: jeśli wspólne saldo go nie osiągnie, runda przepada. Dlatego Versus trwa
+  domyślnie 2 dni (pierwsze sprawdzenie po 3. dniu).
+- Gracz bez moda nic nie dostaje, dopóki Versus jest wyłączony. Gdy host włączy Versus, mod potrzebny jest wszystkim -
+  gra bez moda nie rozumie jego wiadomości i wypada z sesji.
+- **Raporty błędów**: przy błędzie moda albo gdy gra ostatnio się wysypała, mod wysyła autorowi krótki raport
+  (Sentry): błąd, linie logu moda, wersje gry / moda / Unity / BepInEx, host czy klient, liczbę graczy, transport i
+  scenę. Bez nicków, czatu, adresów IP i Steam id. Wyłączenie: `send_reports = false` w
+  `BepInEx\config\immortalsouull.tablerivals.cfg`.
+- Problemy: wyślij `BepInEx\LogOutput.log` i `BepInEx\TableRivals\session.log` i opisz, co się stało.
+
+## Licencja
+Table Rivals jest darmowy do gry prywatnej, ale **to nie jest otwarty kod: wszelkie prawa zastrzeżone**. Możesz w
+niego grać, pokazywać go w filmach i na streamach (z nazwą moda, autorem i linkiem do oficjalnej strony) oraz dodawać
+do kolekcji Nexus Mods. Nie wolno go ponownie udostępniać, publikować forków, tłumaczeń ani zmienionych wersji,
+używać jego kodu ani go sprzedawać bez zgody (Discord: `immortal_souul`). Pełna treść: [LICENSE](LICENSE); komponenty
+innych autorów w paczce: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

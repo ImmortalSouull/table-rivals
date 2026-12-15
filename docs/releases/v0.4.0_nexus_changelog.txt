@@ -1,0 +1,8 @@
+0.4.0 - first public beta
+- Table Rivals: a fan-made Versus mode for Gamble With Your Friends (not an official update; not affiliated with TENSTACK).
+- Every player needs the mod; the host starts Versus from the F7 menu.
+- 12 duels at real casino tables, open tables, practice bots, house games, bets, tournaments, events, loans, pawn shop, side jobs, ghosts, 7 languages.
+- Error reports (opt-out: send_reports = false in BepInEx\config\immortalsouull.tablerivals.cfg): mod errors and game crashes, no names, chat, IPs or Steam ids.
+- Own log: BepInEx\TableRivals\session.log; connection facts (transport, joins/leaves, version check).
+- Nothing is sent to players without the mod while Versus is off; a rejoining Steam player gets their wallet back.
+- Tested with 2-4 players over LAN copies; Steam lobby play is NOT tested yet - please report how it goes.

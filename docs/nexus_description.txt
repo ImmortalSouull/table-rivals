@@ -1,0 +1,92 @@
+[size=6][b]Table Rivals[/b][/size]
+[size=4]A fan-made Versus mode for Gamble With Your Friends[/size]
+
+[b][color=#e06666]Fan-made mod. Not an official update of the game, and not made, endorsed or supported by TENSTACK or the developers of Gamble With Your Friends.[/color][/b]
+
+[b]Every player needs the mod (the same version). The host starts Versus from the F7 menu.[/b]
+[b]Public beta (0.4.0):[/b] tested with 2-4 players over a local network. Playing through the game's normal Steam lobby has [b]not been tested yet[/b] - please tell me in the comments how it went (even "it worked").
+
+Your friends are no longer your teammates. Everyone starts with the same money, and the only way to get rich is to win it from each other: duels at the casino's tables, open tables, loans, the pawn shop, side jobs and a debt collector who always comes back.
+
+[size=4][b]What's in it[/b][/size]
+[list]
+[*][b]Versus mode[/b]: the host presses F7, picks the rules, Enter - everyone gets their own wallet.
+[*][b]12 duels, player vs player[/b], played at a real casino table with the game's own cards, dice, revolver and chess pieces: coin flip, higher/lower, blackjack, revolver duel, liar's dice, Texas hold'em (2-6), checkers, chess (5-minute blitz), quick draw, react, catch.
+[*][b]Challenges[/b]: look at a player, press G, pick a game and a stake - they accept, refuse or raise. Open tables with a stake on a sign; poker for up to 6.
+[*][b]Practice tables[/b] against bots (easy / normal / tricky) with a one-line rule hint.
+[*][b]House games[/b]: European roulette and craps against the casino. [b]Bets[/b] on the duck race and on your friends' duels.
+[*][b]Tournaments[/b], [b]casino events[/b] (happy hour, kind loan shark, double contracts, jackpot), daily [b]contracts[/b], [b]achievements[/b].
+[*][b]Loan shark and pawn shop[/b] (L); the [b]collector[/b] comes when a debt doubles. Nothing left to give: you are eliminated and fly around as a ghost, betting glory on the living.
+[*][b]Side jobs[/b]: unloading crates, cleaning up, serving drinks to the casino's guests. [b]Finds[/b] on the floor. [b]Stealing[/b] with the casino's bat (the host can turn it off).
+[*]Starting perks, daily allowance, three ways to win: by default the [b]richest after 2 days[/b] wins (the host can pick more days, the first to a target, or the last one standing).
+[*]Camera mode (F8). [b]7 languages[/b]: English, Russian, Polish, German, Spanish, Portuguese (Brazil), Chinese (Simplified).
+[/list]
+
+[size=4][b]Install[/b][/size]
+Close the game, unpack the zip, run [b]install.bat[/b] - it finds the game in Steam and installs BepInEx 5 and the mod. Uninstall: [b]uninstall.bat[/b].
+
+[size=4][b]Controls[/b][/size]
+[list]
+[*]F7 (host) - Versus menu, Enter = start / stop
+[*]G at a player - challenge; Y / N / Shift+R - accept / refuse / raise x2; 1-5 - moves and bets
+[*]G at a casino table - practice vs a bot / open your table / sit down / house games
+[*]L - loan shark, pawn shop, sell finds
+[*]G at a crate, a mess, the bar, a find - side jobs; G at a knocked-down player - take 10% of their cash
+[*]F8 - camera mode
+[/list]
+
+[size=4][b]Good to know[/b][/size]
+[list]
+[*]The game's own quota still counts, so Versus lasts 2 days by default.
+[*][b]Error reports[/b]: mod errors and game crashes are sent to the author (versions, host or client, player count, the mod's own log lines). No player names, no chat, no IP addresses, no Steam ids. Turn off: send_reports = false in BepInEx\config\immortalsouull.tablerivals.cfg.
+[*]Problems: post BepInEx\LogOutput.log and BepInEx\TableRivals\session.log.
+[/list]
+
+[size=4][b]License[/b][/size]
+Free for personal use, but not open source: [b]all rights reserved[/b]. You may play it, show it in videos and streams (with the mod's name, author and a link to the official page) and add it to Nexus Mods Collections. No re-uploads, forks, translations, modified versions, code reuse or selling without permission (Discord: immortal_souul). Full terms: [url=https://github.com/ImmortalSouull/table-rivals/blob/main/LICENSE]LICENSE[/url], bundled components: [url=https://github.com/ImmortalSouull/table-rivals/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+
+[line]
+
+[size=5][b]Table Rivals - РУССКИЙ[/b][/size]
+[b][color=#e06666]Фанатский мод. Не официальное обновление игры; TENSTACK и разработчики Gamble With Your Friends его не делали, не одобряли и не поддерживают.[/color][/b]
+[b]Мод нужен каждому игроку (одна версия). Versus запускает хост в меню F7.[/b]
+[b]Открытая бета (0.4.0):[/b] проверено на 2-4 игроках по локальной сети. Игру через обычное лобби Steam [b]ещё не проверяли[/b] - напишите в комментариях, как прошло.
+
+Друзья больше не команда. У всех одинаковые деньги на старте, а разбогатеть можно, только выиграв их друг у друга.
+[list]
+[*][b]12 дуэлей[/b] за настоящим столом казино: монетка, выше/ниже, блэкджек, дуэль на револьверах, кости лжеца, холдем (2-6), шашки, шахматы, быстрый выстрел, реакция, «поймай кость».
+[*]Вызовы (принять / отказаться / поднять), открытые столы, покер до 6 человек, тренировка с ботами (3 уровня).
+[*]Рулетка и крэпс против казино, ставки на утиные бега и на дуэли друзей, турниры, события казино, контракты, достижения.
+[*]Ростовщик и ломбард (L), коллектор; выбывшие становятся призраками и ставят славу на живых.
+[*]Подработки (ящики, уборка, официант), находки, кражи битой казино (хост может выключить).
+[*]Победа по умолчанию: самый богатый через 2 дня (хост может выбрать больше дней, гонку до цели или «последний оставшийся»).
+[*]Режим камеры (F8), 7 языков.
+[/list]
+Установка: закрой игру, распакуй архив, запусти [b]install.bat[/b]. Удаление: [b]uninstall.bat[/b].
+Отчёты об ошибках: ошибки мода и вылеты игры уходят автору (версии, хост/клиент, число игроков, строки лога мода) - без имён, чата, IP и Steam id. Выключить: send_reports = false в BepInEx\config\immortalsouull.tablerivals.cfg.
+
+[b]Лицензия[/b]
+Бесплатно для личной игры, но это не открытый код: [b]все права защищены[/b]. Можно играть, показывать мод в видео и стримах (с названием, автором и ссылкой) и добавлять в коллекции Nexus. Нельзя перезаливать, выпускать форки, переводы и изменённые версии, использовать код или продавать без разрешения (Discord: immortal_souul). Полный текст: [url=https://github.com/ImmortalSouull/table-rivals/blob/main/LICENSE]LICENSE[/url], сторонние компоненты: [url=https://github.com/ImmortalSouull/table-rivals/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+
+[line]
+
+[size=5][b]Table Rivals - POLSKI[/b][/size]
+[b][color=#e06666]Mod fanowski. To nie jest oficjalna aktualizacja gry; TENSTACK ani twórcy Gamble With Your Friends go nie zrobili, nie zatwierdzili i nie wspierają.[/color][/b]
+[b]Mod musi mieć każdy gracz (ta sama wersja). Tryb Versus włącza host w menu F7.[/b]
+[b]Otwarta beta (0.4.0):[/b] testowane z 2-4 graczami w sieci lokalnej. Gry przez zwykłe lobby Steam [b]jeszcze nie testowano[/b] - napiszcie w komentarzach, jak poszło.
+
+Przyjaciele nie są już drużyną. Wszyscy zaczynają z tymi samymi pieniędzmi, a wzbogacić się można tylko wygrywając je od siebie nawzajem.
+[list]
+[*][b]12 pojedynków[/b] przy prawdziwym stole kasyna: rzut monetą, wyżej/niżej, blackjack, pojedynek na rewolwery, kości kłamcy, hold'em (2-6), warcaby, szachy, szybki strzał, reakcja, „złap kość”.
+[*]Wyzwania (przyjmij / odmów / podbij), otwarte stoły, poker do 6 osób, trening z botami (3 poziomy).
+[*]Ruletka i craps przeciw kasynu, zakłady na wyścig kaczek i na pojedynki przyjaciół, turnieje, wydarzenia, kontrakty, osiągnięcia.
+[*]Lichwiarz i lombard (L), windykator; ci, którzy odpadli, zostają duchami i obstawiają chwałę na żywych.
+[*]Prace dorywcze (skrzynie, sprzątanie, kelner), znaleziska, kradzież kijem kasyna (host może wyłączyć).
+[*]Domyślnie wygrywa najbogatszy po 2 dniach (host może ustawić więcej dni, wyścig do celu albo „ostatni w grze”).
+[*]Tryb kamery (F8), 7 języków.
+[/list]
+Instalacja: zamknij grę, rozpakuj archiwum, uruchom [b]install.bat[/b]. Odinstalowanie: [b]uninstall.bat[/b].
+Raporty błędów: błędy moda i awarie gry trafiają do autora (wersje, host/klient, liczba graczy, linie logu moda) - bez nicków, czatu, IP i Steam id. Wyłączenie: send_reports = false w BepInEx\config\immortalsouull.tablerivals.cfg.
+
+[b]Licencja[/b]
+Za darmo do gry prywatnej, ale to nie jest otwarty kod: [b]wszelkie prawa zastrzeżone[/b]. Możesz grać, pokazywać mod w filmach i na streamach (z nazwą, autorem i linkiem) oraz dodawać go do kolekcji Nexus. Nie wolno ponownie udostępniać, publikować forków, tłumaczeń ani zmienionych wersji, używać kodu ani sprzedawać bez zgody (Discord: immortal_souul). Pełna treść: [url=https://github.com/ImmortalSouull/table-rivals/blob/main/LICENSE]LICENSE[/url], komponenty innych autorów: [url=https://github.com/ImmortalSouull/table-rivals/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
