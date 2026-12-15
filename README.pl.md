@@ -6,7 +6,7 @@
 > **Mod fanowski.** To nie jest oficjalna aktualizacja gry; TENSTACK ani twórcy Gamble With Your Friends go nie
 > zrobili, nie zatwierdzili i nie wspierają.  
 > **Mod musi mieć każdy gracz** (ta sama wersja). **Host wybiera Versus w menu głównym gry (albo wciska F7 w grze).**  
-> **Otwarta beta (0.6.0):** testowane z 2-4 graczami w sieci lokalnej (kopie gry na jednym PC). Gry przez zwykłe
+> **Otwarta beta (0.7.0):** testowane z 2-4 graczami w sieci lokalnej (kopie gry na jednym PC). Gry przez zwykłe
 > lobby Steam **jeszcze nie testowano** - jeśli spróbujecie, dajcie znać, jak poszło
 > ([issues](https://github.com/ImmortalSouull/table-rivals/issues) albo komentarze na Nexus Mods).
 
@@ -15,15 +15,17 @@ od siebie nawzajem: pojedynki przy stołach kasyna, otwarte stoły ze stawką na
 dorywcze i windykator, który zawsze wraca.
 
 ## Pobieranie
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.6.0.zip` (także na Nexus Mods).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.7.0.zip` (także na Nexus Mods).
 To repozytorium zawiera tylko dokumentację; kod moda jest zamknięty.
 
 ## Co zawiera
 - **Tryb Versus**: w menu głównym gry host wybiera **"Przeciw znajomym"** (zaraz pod "Utwórz grę"), ustawia zasady
   i wciska "Utwórz grę przeciw znajomym"; Versus włączy się sam, gdy gra wystartuje. Albo F7 w grze. Każdy ma własny portfel.
-- **12 pojedynków gracz kontra gracz**: rzut monetą, wyżej/niżej, blackjack, pojedynek na rewolwery (każdy strzał
+- **14 pojedynków gracz kontra gracz**: rzut monetą, wyżej/niżej, blackjack, pojedynek na rewolwery (każdy strzał
   droższy), kości kłamcy, Texas hold'em, warcaby (zasady angielskie lub rosyjskie), szachy (blitz 5 minut) i trzy
-  pojedynki na refleks: szybki strzał, reakcja (wciśnij, gdy odkryje się wywołana karta) i „złap kość”.
+  pojedynki na refleks: szybki strzał, reakcja (wciśnij, gdy odkryje się wywołana karta) i „złap kość”; nowe w 0.7.0:
+  **rzutki** (301: każda rzutka celowana - potrójna 20, pole, bull albo zamknięcie) i **siłowanie na rękę** (wciskaj
+  [1] i [2] na zmianę, szybko).
   Pojedynki toczą się przy prawdziwym stole kasyna: karty, kości, rewolwer, plansza i figury szachowe z samej gry
   pojawiają się na suknie.
 - **Wyzwania**: patrzysz na gracza, G, wybierasz grę i stawkę. Przyjmuje, odmawia albo podbija (x2).

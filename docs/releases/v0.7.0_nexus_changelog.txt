@@ -1,0 +1,5 @@
+0.7.0 - two new duels: darts and arm wrestling
+- Darts (301): three aimed darts a turn (treble 20, a single, the bull, or the finish you need); under 0 = bust.
+- Arm wrestling: press 1 and 2 in turn as fast as you can; arms down, or leaning after 25 s, wins.
+- Both at a casino table, against friends for money or against practice bots, and in tournaments.
+- Tested with 2 and 4 players over LAN copies; Steam lobby, tournaments of the new duels and arm wrestling over a real internet connection are NOT tested.

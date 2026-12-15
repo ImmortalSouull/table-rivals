@@ -6,7 +6,7 @@ English | [Русский](README.ru.md) | [Polski](README.pl.md)
 > **Fan-made mod.** Not an official update of the game, and not made, endorsed or supported by TENSTACK or the
 > developers of Gamble With Your Friends.  
 > **Every player needs the mod** (the same version). **The host picks Versus in the game's main menu (or presses F7 in the game).**  
-> **Public beta (0.6.0):** tested with 2-4 players over a local network (LAN copies of the game). Playing through the
+> **Public beta (0.7.0):** tested with 2-4 players over a local network (LAN copies of the game). Playing through the
 > game's normal Steam lobby has **not been tested yet** - if you try it, please tell me how it went
 > ([issues](https://github.com/ImmortalSouull/table-rivals/issues) or the Nexus Mods comments).
 
@@ -15,15 +15,17 @@ win it from each other: duels at the casino's tables, open tables with a stake o
 side jobs and a debt collector who always comes back.
 
 ## Download
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.6.0.zip` (also on Nexus Mods).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.7.0.zip` (also on Nexus Mods).
 This repository holds the documentation only; the mod is closed source.
 
 ## What's in it
 - **Versus mode**: in the game's main menu the host picks **Versus** (right under "Create game"), sets the rules and
   presses "Create Versus game"; Versus starts by itself once the game is up. Or F7 in the game. Everyone gets their own wallet.
-- **12 duels, player vs player**: coin flip, higher/lower, blackjack, revolver duel (every pull costs more), liar's dice,
+- **14 duels, player vs player**: coin flip, higher/lower, blackjack, revolver duel (every pull costs more), liar's dice,
   Texas hold'em, checkers (English or Russian rules), chess (5-minute blitz), and three speed duels: quick draw,
-  react (press when the called card turns up) and catch (grab the falling die under the ring).
+  react (press when the called card turns up) and catch (grab the falling die under the ring); new in 0.7.0:
+  **darts** (301: aim every dart - treble 20, a single, the bull or a finish) and **arm wrestling** (press [1] and [2]
+  in turn, fast).
   Duels are played at a real casino table: both players step up to it, and the game's own cards, dice, revolver,
   checkers board and chess pieces appear on the felt.
 - **Challenges**: look at a player, press G, pick a game and a stake. They accept, refuse or raise (x2).
