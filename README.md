@@ -15,7 +15,7 @@ win it from each other: duels at the casino's tables, open tables with a stake o
 side jobs and a debt collector who always comes back.
 
 ## Download
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.7.0.zip` (also on Nexus Mods).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.7.0.zip` (also on [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
 This repository holds the documentation only; the mod is closed source.
 
 ## What's in it

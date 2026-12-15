@@ -15,7 +15,7 @@ od siebie nawzajem: pojedynki przy stołach kasyna, otwarte stoły ze stawką na
 dorywcze i windykator, który zawsze wraca.
 
 ## Pobieranie
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.7.0.zip` (także na Nexus Mods).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.7.0.zip` (także na [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
 To repozytorium zawiera tylko dokumentację; kod moda jest zamknięty.
 
 ## Co zawiera

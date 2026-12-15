@@ -15,7 +15,7 @@
 всегда возвращается.
 
 ## Скачать
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.7.0.zip` (также на Nexus Mods).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.7.0.zip` (также на [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
 В этом репозитории только документация; код мода закрыт.
 
 ## Что внутри

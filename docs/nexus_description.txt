@@ -11,7 +11,7 @@ Your friends are no longer your teammates. Everyone starts with the same money, 
 [size=4][b]What's in it[/b][/size]
 [list]
 [*][b]Versus mode[/b]: in the game's main menu the host picks [b]Versus[/b] (right under "Create game"), sets the rules and presses "Create Versus game" - Versus starts by itself once the game is up (or F7 in the game). Everyone gets their own wallet.
-[*][b]14 duels, player vs player[/b], played at a real casino table with the game's own cards, dice, revolver and chess pieces: coin flip, higher/lower, blackjack, revolver duel, liar's dice, Texas hold'em (2-6), checkers, chess (5-minute blitz), quick draw, react, catch, [b]darts[/b] (301, aim every dart) and [b]arm wrestling[/b] (press 1 and 2 in turn, fast).
+[*][b]14 duels, player vs player[/b], played at a real casino table with the game's own cards, dice, revolver and chess pieces: coin flip, higher/lower, blackjack, revolver duel, liar's dice, Texas hold'em (2-6), checkers, chess (5-minute blitz), quick draw, react, catch. New: [b]darts[/b] (301, aim every dart) and [b]arm wrestling[/b] (press 1 and 2 in turn, fast) - these two are played in the on-screen duel panel for now, 3D pieces come later.
 [*][b]Challenges[/b]: look at a player, press G, pick a game and a stake - they accept, refuse or raise. Open tables with a stake on a sign; poker for up to 6.
 [*][b]Practice tables[/b] against bots (easy / normal / tricky) with a one-line rule hint.
 [*][b]House games[/b]: European roulette and craps against the casino. [b]Bets[/b] on the duck race and on your friends' duels.
@@ -56,7 +56,7 @@ Free for personal use, but not open source: [b]all rights reserved[/b]. You may 
 
 Друзья больше не команда. У всех одинаковые деньги на старте, а разбогатеть можно, только выиграв их друг у друга.
 [list]
-[*][b]14 дуэлей[/b] за настоящим столом казино: монетка, выше/ниже, блэкджек, дуэль на револьверах, кости лжеца, холдем (2-6), шашки, шахматы, быстрый выстрел, реакция, «поймай кость», дартс (301) и армрестлинг.
+[*][b]14 дуэлей[/b] за настоящим столом казино: монетка, выше/ниже, блэкджек, дуэль на револьверах, кости лжеца, холдем (2-6), шашки, шахматы, быстрый выстрел, реакция, «поймай кость». Новые: дартс (301) и армрестлинг - пока в окне дуэли на экране, 3D-предметы будут позже.
 [*]Вызовы (принять / отказаться / поднять), открытые столы, покер до 6 человек, тренировка с ботами (3 уровня).
 [*]Рулетка и крэпс против казино, ставки на утиные бега и на дуэли друзей, турниры, события казино, контракты, достижения.
 [*]Ростовщик и ломбард (L), коллектор забирает орган или предмет (предмет уходит в ломбард); выбывшие становятся призраками и ставят славу на живых.
@@ -80,7 +80,7 @@ Free for personal use, but not open source: [b]all rights reserved[/b]. You may 
 
 Przyjaciele nie są już drużyną. Wszyscy zaczynają z tymi samymi pieniędzmi, a wzbogacić się można tylko wygrywając je od siebie nawzajem.
 [list]
-[*][b]14 pojedynków[/b] przy prawdziwym stole kasyna: rzut monetą, wyżej/niżej, blackjack, pojedynek na rewolwery, kości kłamcy, hold'em (2-6), warcaby, szachy, szybki strzał, reakcja, „złap kość”, rzutki (301) i siłowanie na rękę.
+[*][b]14 pojedynków[/b] przy prawdziwym stole kasyna: rzut monetą, wyżej/niżej, blackjack, pojedynek na rewolwery, kości kłamcy, hold'em (2-6), warcaby, szachy, szybki strzał, reakcja, „złap kość”. Nowe: rzutki (301) i siłowanie na rękę - na razie w oknie pojedynku na ekranie, przedmioty 3D będą później.
 [*]Wyzwania (przyjmij / odmów / podbij), otwarte stoły, poker do 6 osób, trening z botami (3 poziomy).
 [*]Ruletka i craps przeciw kasynu, zakłady na wyścig kaczek i na pojedynki przyjaciół, turnieje, wydarzenia, kontrakty, osiągnięcia.
 [*]Lichwiarz i lombard (L), windykator zabiera organ albo przedmiot (przedmiot trafia do lombardu); ci, którzy odpadli, zostają duchami i obstawiają chwałę na żywych.
