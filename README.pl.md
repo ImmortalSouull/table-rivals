@@ -6,7 +6,7 @@
 > **Mod fanowski.** To nie jest oficjalna aktualizacja gry; TENSTACK ani twórcy Gamble With Your Friends go nie
 > zrobili, nie zatwierdzili i nie wspierają.  
 > **Mod musi mieć każdy gracz** (ta sama wersja). **Host wybiera Versus w menu głównym gry (albo wciska F7 w grze).**  
-> **Otwarta beta (0.5.0):** testowane z 2-4 graczami w sieci lokalnej (kopie gry na jednym PC). Gry przez zwykłe
+> **Otwarta beta (0.6.0):** testowane z 2-4 graczami w sieci lokalnej (kopie gry na jednym PC). Gry przez zwykłe
 > lobby Steam **jeszcze nie testowano** - jeśli spróbujecie, dajcie znać, jak poszło
 > ([issues](https://github.com/ImmortalSouull/table-rivals/issues) albo komentarze na Nexus Mods).
 
@@ -15,7 +15,7 @@ od siebie nawzajem: pojedynki przy stołach kasyna, otwarte stoły ze stawką na
 dorywcze i windykator, który zawsze wraca.
 
 ## Pobieranie
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.5.0.zip` (także na Nexus Mods).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.6.0.zip` (także na Nexus Mods).
 To repozytorium zawiera tylko dokumentację; kod moda jest zamknięty.
 
 ## Co zawiera
@@ -40,7 +40,10 @@ To repozytorium zawiera tylko dokumentację; kod moda jest zamknięty.
   obstawiasz chwałę na żywych i możesz ich straszyć.
 - **Prace dorywcze**: rozładunek skrzyń, sprzątanie, podawanie drinków gościom kasyna. **Znaleziska** do sprzedania.
 - **Kradzież**: przewróć rywala kijem kasyna i zabierz 10% jego gotówki (host może to wyłączyć).
-- **Bonusy startowe**, **dzienny zasiłek** (najbiedniejsi dostają podwójnie), **kontrakty dnia**, **osiągnięcia**.
+- **Bonus startowy**, każdy dostaje jeden losowy: ubezpieczenie, talizman, ułaskawienie, +2 odmowy, **prezent**
+  (przedmiot z gry w rękach), **podgląd** (raz zobacz ukrytą kartę lub kości rywala w pojedynku) albo **ponowny rzut**
+  (raz rzuć swoimi kośćmi jeszcze raz / nowa odkryta karta w wyżej/niżej). Podgląd i rzut to dodatkowy ruch w twojej turze.
+- **Dzienny zasiłek** (najbiedniejsi dostają podwójnie), **kontrakty dnia**, **osiągnięcia**.
 - **Jak się kończy (wybiera host)**: domyślnie wygrywa **najbogatszy po 2 dniach**; host może ustawić więcej dni,
   wyścig do celu albo „ostatni w grze”.
 - **Tryb kamery (F8)** do nagrań. **7 języków**: angielski, rosyjski, polski, niemiecki, hiszpański, portugalski

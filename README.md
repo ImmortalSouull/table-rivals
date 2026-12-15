@@ -6,7 +6,7 @@ English | [Русский](README.ru.md) | [Polski](README.pl.md)
 > **Fan-made mod.** Not an official update of the game, and not made, endorsed or supported by TENSTACK or the
 > developers of Gamble With Your Friends.  
 > **Every player needs the mod** (the same version). **The host picks Versus in the game's main menu (or presses F7 in the game).**  
-> **Public beta (0.5.0):** tested with 2-4 players over a local network (LAN copies of the game). Playing through the
+> **Public beta (0.6.0):** tested with 2-4 players over a local network (LAN copies of the game). Playing through the
 > game's normal Steam lobby has **not been tested yet** - if you try it, please tell me how it went
 > ([issues](https://github.com/ImmortalSouull/table-rivals/issues) or the Nexus Mods comments).
 
@@ -15,7 +15,7 @@ win it from each other: duels at the casino's tables, open tables with a stake o
 side jobs and a debt collector who always comes back.
 
 ## Download
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.5.0.zip` (also on Nexus Mods).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.6.0.zip` (also on Nexus Mods).
 This repository holds the documentation only; the mod is closed source.
 
 ## What's in it
@@ -40,7 +40,10 @@ This repository holds the documentation only; the mod is closed source.
   are **eliminated**: you fly around as a ghost, bet glory on the living and can scare them.
 - **Side jobs**: unloading crates, cleaning up, serving drinks to the casino's guests. **Finds** on the floor to sell.
 - **Stealing**: knock a rival over with the casino's bat and take 10% of their cash (the host can turn it off).
-- **Starting perks**, **daily allowance** (double for the poorest), **daily contracts**, **achievements**.
+- **Starting bonus**, one each at random: insurance, lucky charm, pardon, +2 refusals, a **gift** (a game item in your
+  hands), **peek** (once, the other's hidden card or dice in a duel) or **reroll** (once, roll your dice again / a new
+  open card in higher/lower). Peek and reroll show up as an extra move on your turn.
+- **Daily allowance** (double for the poorest), **daily contracts**, **achievements**.
 - **How it ends (host picks)**: by default the **richest after 2 days** wins; the host can switch to more days, the
   first to a target, or the last one standing.
 - **Camera mode (F8)** for videos. **7 languages**: English, Russian, Polish, German, Spanish, Portuguese (Brazil),

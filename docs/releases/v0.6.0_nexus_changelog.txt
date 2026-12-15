@@ -1,0 +1,5 @@
+0.6.0 - new starting bonuses: gift, peek, reroll
+- Gift: a game item from the casino in your hands at the start.
+- Peek: once, see the other's hidden blackjack card, liar's dice or the next higher/lower card (an extra move on your turn).
+- Reroll: once, roll your liar's dice again or swap the open higher/lower card.
+- Tested with 2 and 4 players over LAN copies; Steam lobby hosting is still NOT tested.

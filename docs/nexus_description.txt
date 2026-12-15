@@ -4,7 +4,7 @@
 [b][color=#e06666]Fan-made mod. Not an official update of the game, and not made, endorsed or supported by TENSTACK or the developers of Gamble With Your Friends.[/color][/b]
 
 [b]Every player needs the mod (the same version). The host picks Versus in the game's main menu (or presses F7 in the game).[/b]
-[b]Public beta (0.5.0):[/b] tested with 2-4 players over a local network. Playing through the game's normal Steam lobby has [b]not been tested yet[/b] - please tell me in the comments how it went (even "it worked").
+[b]Public beta (0.6.0):[/b] tested with 2-4 players over a local network. Playing through the game's normal Steam lobby has [b]not been tested yet[/b] - please tell me in the comments how it went (even "it worked").
 
 Your friends are no longer your teammates. Everyone starts with the same money, and the only way to get rich is to win it from each other: duels at the casino's tables, open tables, loans, the pawn shop, side jobs and a debt collector who always comes back.
 
@@ -18,7 +18,8 @@ Your friends are no longer your teammates. Everyone starts with the same money, 
 [*][b]Tournaments[/b], [b]casino events[/b] (happy hour, kind loan shark, double contracts, jackpot), daily [b]contracts[/b], [b]achievements[/b].
 [*][b]Loan shark and pawn shop[/b] (L); the [b]collector[/b] comes when a debt doubles and takes an organ or an item you carry (taken items go to the pawn shop, anyone can buy them). Nothing left to give: you are eliminated and fly around as a ghost, betting glory on the living.
 [*][b]Side jobs[/b]: unloading crates, cleaning up, serving drinks to the casino's guests. [b]Finds[/b] on the floor. [b]Stealing[/b] with the casino's bat (the host can turn it off).
-[*]Starting perks, daily allowance, three ways to win: by default the [b]richest after 2 days[/b] wins (the host can pick more days, the first to a target, or the last one standing).
+[*][b]Starting bonus[/b], one each at random: insurance, lucky charm, pardon, +2 refusals, a [b]gift[/b] (a game item in your hands), [b]peek[/b] (once, the other's hidden card or dice in a duel) or [b]reroll[/b] (once, your dice again / a new open card in higher/lower).
+[*]Daily allowance, three ways to win: by default the [b]richest after 2 days[/b] wins (the host can pick more days, the first to a target, or the last one standing).
 [*]Camera mode (F8). [b]7 languages[/b]: English, Russian, Polish, German, Spanish, Portuguese (Brazil), Chinese (Simplified).
 [/list]
 
@@ -51,7 +52,7 @@ Free for personal use, but not open source: [b]all rights reserved[/b]. You may 
 [size=5][b]Table Rivals - РУССКИЙ[/b][/size]
 [b][color=#e06666]Фанатский мод. Не официальное обновление игры; TENSTACK и разработчики Gamble With Your Friends его не делали, не одобряли и не поддерживают.[/color][/b]
 [b]Мод нужен каждому игроку (одна версия). Хост выбирает «Против друзей» в главном меню игры (или F7 в игре).[/b]
-[b]Открытая бета (0.5.0):[/b] проверено на 2-4 игроках по локальной сети. Игру через обычное лобби Steam [b]ещё не проверяли[/b] - напишите в комментариях, как прошло.
+[b]Открытая бета (0.6.0):[/b] проверено на 2-4 игроках по локальной сети. Игру через обычное лобби Steam [b]ещё не проверяли[/b] - напишите в комментариях, как прошло.
 
 Друзья больше не команда. У всех одинаковые деньги на старте, а разбогатеть можно, только выиграв их друг у друга.
 [list]
@@ -61,6 +62,7 @@ Free for personal use, but not open source: [b]all rights reserved[/b]. You may 
 [*]Ростовщик и ломбард (L), коллектор забирает орган или предмет (предмет уходит в ломбард); выбывшие становятся призраками и ставят славу на живых.
 [*]Подработки (ящики, уборка, официант), находки, кражи битой казино (хост может выключить).
 [*]Победа по умолчанию: самый богатый через 2 дня (хост может выбрать больше дней, гонку до цели или «последний оставшийся»).
+[*]Стартовый бонус: страховка, талисман, помилование, +2 отказа, подарок (предмет игры), подсмотр (карта или кости соперника), переброс.
 [*]Режим камеры (F8), 7 языков.
 [/list]
 Установка: закрой игру, распакуй архив, запусти [b]install.bat[/b]. Удаление: [b]uninstall.bat[/b].
@@ -74,7 +76,7 @@ Free for personal use, but not open source: [b]all rights reserved[/b]. You may 
 [size=5][b]Table Rivals - POLSKI[/b][/size]
 [b][color=#e06666]Mod fanowski. To nie jest oficjalna aktualizacja gry; TENSTACK ani twórcy Gamble With Your Friends go nie zrobili, nie zatwierdzili i nie wspierają.[/color][/b]
 [b]Mod musi mieć każdy gracz (ta sama wersja). Host wybiera „Przeciw znajomym” w menu głównym gry (albo F7 w grze).[/b]
-[b]Otwarta beta (0.5.0):[/b] testowane z 2-4 graczami w sieci lokalnej. Gry przez zwykłe lobby Steam [b]jeszcze nie testowano[/b] - napiszcie w komentarzach, jak poszło.
+[b]Otwarta beta (0.6.0):[/b] testowane z 2-4 graczami w sieci lokalnej. Gry przez zwykłe lobby Steam [b]jeszcze nie testowano[/b] - napiszcie w komentarzach, jak poszło.
 
 Przyjaciele nie są już drużyną. Wszyscy zaczynają z tymi samymi pieniędzmi, a wzbogacić się można tylko wygrywając je od siebie nawzajem.
 [list]
@@ -84,6 +86,7 @@ Przyjaciele nie są już drużyną. Wszyscy zaczynają z tymi samymi pieniędzmi
 [*]Lichwiarz i lombard (L), windykator zabiera organ albo przedmiot (przedmiot trafia do lombardu); ci, którzy odpadli, zostają duchami i obstawiają chwałę na żywych.
 [*]Prace dorywcze (skrzynie, sprzątanie, kelner), znaleziska, kradzież kijem kasyna (host może wyłączyć).
 [*]Domyślnie wygrywa najbogatszy po 2 dniach (host może ustawić więcej dni, wyścig do celu albo „ostatni w grze”).
+[*]Bonus startowy: ubezpieczenie, talizman, ułaskawienie, +2 odmowy, prezent (przedmiot z gry), podgląd (karta lub kości rywala), ponowny rzut.
 [*]Tryb kamery (F8), 7 języków.
 [/list]
 Instalacja: zamknij grę, rozpakuj archiwum, uruchom [b]install.bat[/b]. Odinstalowanie: [b]uninstall.bat[/b].
