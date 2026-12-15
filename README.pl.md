@@ -5,8 +5,8 @@
 
 > **Mod fanowski.** To nie jest oficjalna aktualizacja gry; TENSTACK ani twórcy Gamble With Your Friends go nie
 > zrobili, nie zatwierdzili i nie wspierają.  
-> **Mod musi mieć każdy gracz** (ta sama wersja). **Tryb Versus włącza host w menu F7.**  
-> **Otwarta beta (0.4.0):** testowane z 2-4 graczami w sieci lokalnej (kopie gry na jednym PC). Gry przez zwykłe
+> **Mod musi mieć każdy gracz** (ta sama wersja). **Host wybiera Versus w menu głównym gry (albo wciska F7 w grze).**  
+> **Otwarta beta (0.5.0):** testowane z 2-4 graczami w sieci lokalnej (kopie gry na jednym PC). Gry przez zwykłe
 > lobby Steam **jeszcze nie testowano** - jeśli spróbujecie, dajcie znać, jak poszło
 > ([issues](https://github.com/ImmortalSouull/table-rivals/issues) albo komentarze na Nexus Mods).
 
@@ -15,11 +15,12 @@ od siebie nawzajem: pojedynki przy stołach kasyna, otwarte stoły ze stawką na
 dorywcze i windykator, który zawsze wraca.
 
 ## Pobieranie
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.4.0.zip` (także na Nexus Mods).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.5.0.zip` (także na Nexus Mods).
 To repozytorium zawiera tylko dokumentację; kod moda jest zamknięty.
 
 ## Co zawiera
-- **Tryb Versus**: host wciska F7, wybiera zasady, Enter - każdy dostaje własny portfel.
+- **Tryb Versus**: w menu głównym gry host wybiera **"Przeciw znajomym"** (zaraz pod "Utwórz grę"), ustawia zasady
+  i wciska "Utwórz grę przeciw znajomym"; Versus włączy się sam, gdy gra wystartuje. Albo F7 w grze. Każdy ma własny portfel.
 - **12 pojedynków gracz kontra gracz**: rzut monetą, wyżej/niżej, blackjack, pojedynek na rewolwery (każdy strzał
   droższy), kości kłamcy, Texas hold'em, warcaby (zasady angielskie lub rosyjskie), szachy (blitz 5 minut) i trzy
   pojedynki na refleks: szybki strzał, reakcja (wciśnij, gdy odkryje się wywołana karta) i „złap kość”.
@@ -34,7 +35,8 @@ To repozytorium zawiera tylko dokumentację; kod moda jest zamknięty.
 - **Turnieje**: host wybiera grę i wpisowe; drabinka rozgrywa się sama, zwycięzca zabiera wpisowe.
 - **Wydarzenia kasyna**: jedno dziennie - happy hour, łagodny lichwiarz, podwójne kontrakty albo jackpot.
 - **Lichwiarz i lombard** (L): pożyczka (oprocentowanie ustala host) albo zastaw przedmiotów - wykupić je może każdy.
-- **Windykator**: gdy dług się podwoi, przychodzi po swoje. Nie masz nic do oddania - **odpadasz**: latasz jako duch,
+- **Windykator**: gdy dług się podwoi, przychodzi po swoje: organ albo przedmiot, który niesiesz (w rękach lub
+  kieszeniach); zabrany przedmiot trafia do lombardu i każdy może go odkupić. Nie masz nic do oddania - **odpadasz**: latasz jako duch,
   obstawiasz chwałę na żywych i możesz ich straszyć.
 - **Prace dorywcze**: rozładunek skrzyń, sprzątanie, podawanie drinków gościom kasyna. **Znaleziska** do sprzedania.
 - **Kradzież**: przewróć rywala kijem kasyna i zabierz 10% jego gotówki (host może to wyłączyć).
@@ -54,7 +56,8 @@ Odinstalowanie: **uninstall.bat**.
 ## Sterowanie
 | Klawisz | Co robi |
 |---|---|
-| F7 (host) | menu Versus: pieniądze, warcaby, odmowy, warunek wygranej, dni / cel, odsetki, zasiłek, kontrakty, wydarzenia, kradzieże, turniej; Enter = start / stop |
+| Menu główne -> "Przeciw znajomym" (host) | zasady (klik = dalej, prawy klik = wstecz), "Utwórz grę przeciw znajomym" |
+| F7 (host) | menu Versus w grze: pieniądze, warcaby, odmowy, warunek wygranej, dni / cel, odsetki, zasiłek, kontrakty, wydarzenia, kradzieże, turniej; Enter = start / stop |
 | G na gracza | wyzwanie na pojedynek |
 | Y / N / Shift+R | przyjmij / odmów / podbij x2 |
 | 1-5 | ruchy w pojedynku; widzowie: zakład na gracza; duchy: zakłady o chwałę |

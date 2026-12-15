@@ -5,8 +5,8 @@ English | [Русский](README.ru.md) | [Polski](README.pl.md)
 
 > **Fan-made mod.** Not an official update of the game, and not made, endorsed or supported by TENSTACK or the
 > developers of Gamble With Your Friends.  
-> **Every player needs the mod** (the same version). **The host starts Versus from the F7 menu.**  
-> **Public beta (0.4.0):** tested with 2-4 players over a local network (LAN copies of the game). Playing through the
+> **Every player needs the mod** (the same version). **The host picks Versus in the game's main menu (or presses F7 in the game).**  
+> **Public beta (0.5.0):** tested with 2-4 players over a local network (LAN copies of the game). Playing through the
 > game's normal Steam lobby has **not been tested yet** - if you try it, please tell me how it went
 > ([issues](https://github.com/ImmortalSouull/table-rivals/issues) or the Nexus Mods comments).
 
@@ -15,11 +15,12 @@ win it from each other: duels at the casino's tables, open tables with a stake o
 side jobs and a debt collector who always comes back.
 
 ## Download
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.4.0.zip` (also on Nexus Mods).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.5.0.zip` (also on Nexus Mods).
 This repository holds the documentation only; the mod is closed source.
 
 ## What's in it
-- **Versus mode**: the host presses F7, picks the rules, Enter - everyone gets their own wallet.
+- **Versus mode**: in the game's main menu the host picks **Versus** (right under "Create game"), sets the rules and
+  presses "Create Versus game"; Versus starts by itself once the game is up. Or F7 in the game. Everyone gets their own wallet.
 - **12 duels, player vs player**: coin flip, higher/lower, blackjack, revolver duel (every pull costs more), liar's dice,
   Texas hold'em, checkers (English or Russian rules), chess (5-minute blitz), and three speed duels: quick draw,
   react (press when the called card turns up) and catch (grab the falling die under the ring).
@@ -34,7 +35,8 @@ This repository holds the documentation only; the mod is closed source.
 - **Tournaments**: the host picks a game and an entry fee; the bracket plays itself out, the champion takes the fees.
 - **Casino events**: one a day - happy hour, a kind loan shark, double contracts or a jackpot.
 - **Loan shark and pawn shop** (L): borrow (the host sets the interest) or pawn items - anyone can buy them back.
-- **The collector**: once a debt doubles, he comes to collect from your character. Nothing left to give and you
+- **The collector**: once a debt doubles, he comes to collect: an organ or an item you carry (in your hands or
+  pockets); a taken item goes to the pawn shop, so anyone can buy it. Nothing left to give and you
   are **eliminated**: you fly around as a ghost, bet glory on the living and can scare them.
 - **Side jobs**: unloading crates, cleaning up, serving drinks to the casino's guests. **Finds** on the floor to sell.
 - **Stealing**: knock a rival over with the casino's bat and take 10% of their cash (the host can turn it off).
@@ -54,7 +56,8 @@ Uninstall: run **uninstall.bat**.
 ## Controls
 | Key | What it does |
 |---|---|
-| F7 (host) | Versus menu: start money, checkers rules, refusals, win condition, days / target, loan interest, allowance, contracts, events, stealing, tournament; Enter = start / stop |
+| Main menu -> Versus (host) | the rules (click = next, right click = back), "Create Versus game" |
+| F7 (host) | Versus menu in the game: start money, checkers rules, refusals, win condition, days / target, loan interest, allowance, contracts, events, stealing, tournament; Enter = start / stop |
 | G at a player | challenge to a duel |
 | Y / N / Shift+R | accept / refuse / raise x2 |
 | 1-5 | moves in a duel; spectators: bet on a duelist; ghosts: glory bets |

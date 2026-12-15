@@ -1,0 +1,5 @@
+0.5.0 - Versus from the main menu, the collector takes items
+- New "Versus" entry in the game's main menu (under "Create game", the menu's own buttons): set the rules, "Create Versus game", and Versus starts by itself once the game is up. F7 still works.
+- The collector can take items you carry (hands or pockets), not only organs; taken items go to the pawn shop where anyone can buy them back.
+- A note when players have different versions of the mod.
+- Tested with 2 and 4 players over LAN copies; Steam lobby hosting is still NOT tested - please report how it goes.
