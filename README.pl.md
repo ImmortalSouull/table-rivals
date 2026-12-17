@@ -6,7 +6,7 @@
 > **Mod fanowski.** To nie jest oficjalna aktualizacja gry; TENSTACK ani twórcy Gamble With Your Friends go nie
 > zrobili, nie zatwierdzili i nie wspierają.  
 > **Mod musi mieć każdy gracz** (ta sama wersja). **Host wybiera Versus w menu głównym gry (albo wciska F7 w grze).**  
-> **Otwarta beta (0.8.0):** testowane z 2-4 graczami w sieci lokalnej (kopie gry na jednym PC). Gry przez zwykłe
+> **Otwarta beta (0.8.1):** testowane z 2-4 graczami w sieci lokalnej (kopie gry na jednym PC). Gry przez zwykłe
 > lobby Steam **jeszcze nie testowano** - jeśli spróbujecie, dajcie znać, jak poszło
 > ([issues](https://github.com/ImmortalSouull/table-rivals/issues) albo komentarze na Nexus Mods).
 
@@ -15,7 +15,7 @@ od siebie nawzajem: pojedynki przy stołach kasyna, otwarte stoły ze stawką na
 dorywcze i windykator, który zawsze wraca.
 
 ## Pobieranie
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.8.0.zip` (także na [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.8.1.zip` (także na [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
 To repozytorium zawiera tylko dokumentację; kod moda jest zamknięty.
 
 ## Co zawiera
@@ -34,7 +34,7 @@ To repozytorium zawiera tylko dokumentację; kod moda jest zamknięty.
   Kilka odmów za darmo, potem odmowa kosztuje karę.
 - **Otwarte stoły** ze stawką na tabliczce; **poker do 6 osób** przy stołach pokerowych kasyna.
 - **Stoły treningowe**: każdy pojedynek z botem za darmo (łatwy / normalny / sprytny) z podpowiedzią zasad.
-- **Gry przeciw kasynu**: ruletka europejska i craps. Ruletka kręci prawdziwym kołem stołu: kulka naprawdę wpada na wylosowaną liczbę, widzą to wszyscy obok (nowość w 0.8.0).
+- **Gry przeciw kasynu**: ruletka europejska i craps, obie przy prawdziwych stołach kasyna. Ruletka kręci prawdziwym kołem stołu: kulka naprawdę wpada na wylosowaną liczbę (0.8.0). **Nowość w 0.8.1:** w crapsie kości są rzucane na stół do crapsa - kości samej gry lecą z ręki, odbijają się, toczą i zatrzymują na wyrzuconych liczbach, rzut za rzutem, aż zakład się rozstrzygnie; tablice stołu pokazują punkt. Wszyscy obok widzą ten sam rzut.
 - **Zakłady**: na wyścig kaczek przeciw innym graczom i na pojedynki przyjaciół (20 sekund na zakład).
 - **Turnieje**: host wybiera grę i wpisowe; drabinka rozgrywa się sama, zwycięzca zabiera wpisowe.
 - **Wydarzenia kasyna**: jedno dziennie - happy hour, łagodny lichwiarz, podwójne kontrakty albo jackpot.

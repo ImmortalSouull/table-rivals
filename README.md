@@ -6,7 +6,7 @@ English | [Русский](README.ru.md) | [Polski](README.pl.md)
 > **Fan-made mod.** Not an official update of the game, and not made, endorsed or supported by TENSTACK or the
 > developers of Gamble With Your Friends.  
 > **Every player needs the mod** (the same version). **The host picks Versus in the game's main menu (or presses F7 in the game).**  
-> **Public beta (0.8.0):** tested with 2-4 players over a local network (LAN copies of the game). Playing through the
+> **Public beta (0.8.1):** tested with 2-4 players over a local network (LAN copies of the game). Playing through the
 > game's normal Steam lobby has **not been tested yet** - if you try it, please tell me how it went
 > ([issues](https://github.com/ImmortalSouull/table-rivals/issues) or the Nexus Mods comments).
 
@@ -15,7 +15,7 @@ win it from each other: duels at the casino's tables, open tables with a stake o
 side jobs and a debt collector who always comes back.
 
 ## Download
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.8.0.zip` (also on [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.8.1.zip` (also on [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
 This repository holds the documentation only; the mod is closed source.
 
 ## What's in it
@@ -34,7 +34,7 @@ This repository holds the documentation only; the mod is closed source.
   A few free refusals, then refusing costs a fine.
 - **Open tables** with your stake on a sign; **poker for up to 6** at the casino's poker tables.
 - **Practice tables**: any duel against a bot for free (easy / normal / tricky), with a one-line rule hint.
-- **House games**: European roulette and craps against the casino. Roulette spins the table's own wheel: the ball really lands on your number, everyone nearby sees it (new in 0.8.0).
+- **House games**: European roulette and craps against the casino, both played on the casino's own tables. Roulette spins the table's own wheel: the ball really lands on your number (0.8.0). **New in 0.8.1:** craps is thrown onto the craps table - the game's own dice fly from your hand, bounce, roll and stop on the numbers you rolled, one throw after another until the line is decided; the table's own boards show the point. Everyone nearby sees the same throw.
 - **Bets**: on the game's duck race against the other players, and on your friends' duels (20 seconds to bet).
 - **Tournaments**: the host picks a game and an entry fee; the bracket plays itself out, the champion takes the fees.
 - **Casino events**: one a day - happy hour, a kind loan shark, double contracts or a jackpot.

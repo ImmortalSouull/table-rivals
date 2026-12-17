@@ -1,0 +1,6 @@
+0.8.1 - craps against the casino is thrown onto the real craps table
+- Craps (pass line / don't pass) is no longer settled at once with a note: the game's own dice are thrown onto the casino's craps table, bounce, roll and stop on the numbers rolled, throw after throw until the bet is decided.
+- The table's own pieces do the rest: hit feedback, the "dice stopped" sound, the table's floating result number and its WIN / LOSE boards showing your point.
+- You are paid when the last die stops; everyone near the table sees the same throw; one throw at a time per table.
+- While the dice roll or the roulette wheel spins, the bet menu shrinks to one line at the bottom so you can watch the table.
+- Tested with 2 and 4 players over LAN copies; the Steam lobby is NOT tested.
