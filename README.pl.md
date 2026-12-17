@@ -6,7 +6,7 @@
 > **Mod fanowski.** To nie jest oficjalna aktualizacja gry; TENSTACK ani twórcy Gamble With Your Friends go nie
 > zrobili, nie zatwierdzili i nie wspierają.  
 > **Mod musi mieć każdy gracz** (ta sama wersja). **Host wybiera Versus w menu głównym gry (albo wciska F7 w grze).**  
-> **Otwarta beta (0.7.0):** testowane z 2-4 graczami w sieci lokalnej (kopie gry na jednym PC). Gry przez zwykłe
+> **Otwarta beta (0.8.0):** testowane z 2-4 graczami w sieci lokalnej (kopie gry na jednym PC). Gry przez zwykłe
 > lobby Steam **jeszcze nie testowano** - jeśli spróbujecie, dajcie znać, jak poszło
 > ([issues](https://github.com/ImmortalSouull/table-rivals/issues) albo komentarze na Nexus Mods).
 
@@ -15,7 +15,7 @@ od siebie nawzajem: pojedynki przy stołach kasyna, otwarte stoły ze stawką na
 dorywcze i windykator, który zawsze wraca.
 
 ## Pobieranie
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.7.0.zip` (także na [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.8.0.zip` (także na [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
 To repozytorium zawiera tylko dokumentację; kod moda jest zamknięty.
 
 ## Co zawiera
@@ -23,16 +23,18 @@ To repozytorium zawiera tylko dokumentację; kod moda jest zamknięty.
   i wciska "Utwórz grę przeciw znajomym"; Versus włączy się sam, gdy gra wystartuje. Albo F7 w grze. Każdy ma własny portfel.
 - **14 pojedynków gracz kontra gracz**: rzut monetą, wyżej/niżej, blackjack, pojedynek na rewolwery (każdy strzał
   droższy), kości kłamcy, Texas hold'em, warcaby (zasady angielskie lub rosyjskie), szachy (blitz 5 minut) i trzy
-  pojedynki na refleks: szybki strzał, reakcja (wciśnij, gdy odkryje się wywołana karta) i „złap kość”; nowe w 0.7.0:
+  pojedynki na refleks: szybki strzał, reakcja (wciśnij, gdy odkryje się wywołana karta) i „złap kość”, a także
   **rzutki** (301: każda rzutka celowana - potrójna 20, pole, bull albo zamknięcie) i **siłowanie na rękę** (wciskaj
   [1] i [2] na zmianę, szybko).
   Pojedynki toczą się przy prawdziwym stole kasyna: karty, kości, rewolwer, plansza i figury szachowe z samej gry
-  pojawiają się na suknie.
+  pojawiają się na suknie. **Nowe w 0.8.0:** rzutki lecą w prawdziwą tarczę 3D na stojaku na stole (każda wbija się
+  tam, gdzie trafiła, wynik jest na tabliczce obok), a siłowanie to dwie splecione ręce na podstawce na stole i pasek
+  przewagi. Klawisze 1-5 tylko wybierają ruch.
 - **Wyzwania**: patrzysz na gracza, G, wybierasz grę i stawkę. Przyjmuje, odmawia albo podbija (x2).
   Kilka odmów za darmo, potem odmowa kosztuje karę.
 - **Otwarte stoły** ze stawką na tabliczce; **poker do 6 osób** przy stołach pokerowych kasyna.
 - **Stoły treningowe**: każdy pojedynek z botem za darmo (łatwy / normalny / sprytny) z podpowiedzią zasad.
-- **Gry przeciw kasynu**: ruletka europejska i craps.
+- **Gry przeciw kasynu**: ruletka europejska i craps. Ruletka kręci prawdziwym kołem stołu: kulka naprawdę wpada na wylosowaną liczbę, widzą to wszyscy obok (nowość w 0.8.0).
 - **Zakłady**: na wyścig kaczek przeciw innym graczom i na pojedynki przyjaciół (20 sekund na zakład).
 - **Turnieje**: host wybiera grę i wpisowe; drabinka rozgrywa się sama, zwycięzca zabiera wpisowe.
 - **Wydarzenia kasyna**: jedno dziennie - happy hour, łagodny lichwiarz, podwójne kontrakty albo jackpot.

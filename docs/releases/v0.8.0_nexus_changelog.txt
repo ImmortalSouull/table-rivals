@@ -1,0 +1,7 @@
+0.8.0 - darts and arm wrestling in 3D at the table, roulette spins the real wheel
+- Darts: a 3D dartboard on a stand in the middle of the table; every dart flies from your side and sticks where it landed, its points pop up, the score is on a slate beside the board.
+- Arm wrestling: two locked arms on an arm wrestling stand on the table; every push tilts the hands, a push meter on the stand shows who is winning.
+- Both against friends and against practice bots; the keys 1-5 only pick the move. Spectators see them too.
+- European roulette against the casino spins the table's own wheel: the ball lands on the number that came up, you are paid when it stops; everyone nearby sees it.
+- Still not 3D: craps against the casino (settled at once with a note).
+- Tested with 2 and 4 players over LAN copies; the Steam lobby and tournaments of these two duels are NOT tested.

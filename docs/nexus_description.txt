@@ -4,17 +4,17 @@
 [b][color=#e06666]Fan-made mod. Not an official update of the game, and not made, endorsed or supported by TENSTACK or the developers of Gamble With Your Friends.[/color][/b]
 
 [b]Every player needs the mod (the same version). The host picks Versus in the game's main menu (or presses F7 in the game).[/b]
-[b]Public beta (0.7.0):[/b] tested with 2-4 players over a local network. Playing through the game's normal Steam lobby has [b]not been tested yet[/b] - please tell me in the comments how it went (even "it worked").
+[b]Public beta (0.8.0):[/b] tested with 2-4 players over a local network. Playing through the game's normal Steam lobby has [b]not been tested yet[/b] - please tell me in the comments how it went (even "it worked").
 
 Your friends are no longer your teammates. Everyone starts with the same money, and the only way to get rich is to win it from each other: duels at the casino's tables, open tables, loans, the pawn shop, side jobs and a debt collector who always comes back.
 
 [size=4][b]What's in it[/b][/size]
 [list]
 [*][b]Versus mode[/b]: in the game's main menu the host picks [b]Versus[/b] (right under "Create game"), sets the rules and presses "Create Versus game" - Versus starts by itself once the game is up (or F7 in the game). Everyone gets their own wallet.
-[*][b]14 duels, player vs player[/b], played at a real casino table with the game's own cards, dice, revolver and chess pieces: coin flip, higher/lower, blackjack, revolver duel, liar's dice, Texas hold'em (2-6), checkers, chess (5-minute blitz), quick draw, react, catch. New: [b]darts[/b] (301, aim every dart) and [b]arm wrestling[/b] (press 1 and 2 in turn, fast) - these two are played in the on-screen duel panel for now, 3D pieces come later.
+[*][b]14 duels, player vs player[/b], played at a real casino table with the game's own cards, dice, revolver and chess pieces: coin flip, higher/lower, blackjack, revolver duel, liar's dice, Texas hold'em (2-6), checkers, chess (5-minute blitz), quick draw, react, catch. [b]Darts[/b] (301, aim every dart) at a 3D dartboard standing on the table - every dart flies and sticks where it landed, the score is on a slate beside it - and [b]arm wrestling[/b] (press 1 and 2 in turn, fast) with two locked arms on a stand and a push meter (new in 0.8.0).
 [*][b]Challenges[/b]: look at a player, press G, pick a game and a stake - they accept, refuse or raise. Open tables with a stake on a sign; poker for up to 6.
 [*][b]Practice tables[/b] against bots (easy / normal / tricky) with a one-line rule hint.
-[*][b]House games[/b]: European roulette and craps against the casino. [b]Bets[/b] on the duck race and on your friends' duels.
+[*][b]House games[/b]: European roulette and craps against the casino; roulette spins the table's own wheel and the ball lands on your number (new in 0.8.0). [b]Bets[/b] on the duck race and on your friends' duels.
 [*][b]Tournaments[/b], [b]casino events[/b] (happy hour, kind loan shark, double contracts, jackpot), daily [b]contracts[/b], [b]achievements[/b].
 [*][b]Loan shark and pawn shop[/b] (L); the [b]collector[/b] comes when a debt doubles and takes an organ or an item you carry (taken items go to the pawn shop, anyone can buy them). Nothing left to give: you are eliminated and fly around as a ghost, betting glory on the living.
 [*][b]Side jobs[/b]: unloading crates, cleaning up, serving drinks to the casino's guests. [b]Finds[/b] on the floor. [b]Stealing[/b] with the casino's bat (the host can turn it off).
@@ -52,13 +52,13 @@ Free for personal use, but not open source: [b]all rights reserved[/b]. You may 
 [size=5][b]Table Rivals - РУССКИЙ[/b][/size]
 [b][color=#e06666]Фанатский мод. Не официальное обновление игры; TENSTACK и разработчики Gamble With Your Friends его не делали, не одобряли и не поддерживают.[/color][/b]
 [b]Мод нужен каждому игроку (одна версия). Хост выбирает «Против друзей» в главном меню игры (или F7 в игре).[/b]
-[b]Открытая бета (0.7.0):[/b] проверено на 2-4 игроках по локальной сети. Игру через обычное лобби Steam [b]ещё не проверяли[/b] - напишите в комментариях, как прошло.
+[b]Открытая бета (0.8.0):[/b] проверено на 2-4 игроках по локальной сети. Игру через обычное лобби Steam [b]ещё не проверяли[/b] - напишите в комментариях, как прошло.
 
 Друзья больше не команда. У всех одинаковые деньги на старте, а разбогатеть можно, только выиграв их друг у друга.
 [list]
-[*][b]14 дуэлей[/b] за настоящим столом казино: монетка, выше/ниже, блэкджек, дуэль на револьверах, кости лжеца, холдем (2-6), шашки, шахматы, быстрый выстрел, реакция, «поймай кость». Новые: дартс (301) и армрестлинг - пока в окне дуэли на экране, 3D-предметы будут позже.
+[*][b]14 дуэлей[/b] за настоящим столом казино: монетка, выше/ниже, блэкджек, дуэль на револьверах, кости лжеца, холдем (2-6), шашки, шахматы, быстрый выстрел, реакция, «поймай кость». Дартс (301) - 3D-мишень на столе, дротики втыкаются туда, куда попали, счёт на табличке рядом; армрестлинг - две сцепленные руки на подставке и шкала перевеса (новое в 0.8.0).
 [*]Вызовы (принять / отказаться / поднять), открытые столы, покер до 6 человек, тренировка с ботами (3 уровня).
-[*]Рулетка и крэпс против казино, ставки на утиные бега и на дуэли друзей, турниры, события казино, контракты, достижения.
+[*]Рулетка и крэпс против казино (рулетка крутит настоящее колесо стола, новое в 0.8.0), ставки на утиные бега и на дуэли друзей, турниры, события казино, контракты, достижения.
 [*]Ростовщик и ломбард (L), коллектор забирает орган или предмет (предмет уходит в ломбард); выбывшие становятся призраками и ставят славу на живых.
 [*]Подработки (ящики, уборка, официант), находки, кражи битой казино (хост может выключить).
 [*]Победа по умолчанию: самый богатый через 2 дня (хост может выбрать больше дней, гонку до цели или «последний оставшийся»).
@@ -76,13 +76,13 @@ Free for personal use, but not open source: [b]all rights reserved[/b]. You may 
 [size=5][b]Table Rivals - POLSKI[/b][/size]
 [b][color=#e06666]Mod fanowski. To nie jest oficjalna aktualizacja gry; TENSTACK ani twórcy Gamble With Your Friends go nie zrobili, nie zatwierdzili i nie wspierają.[/color][/b]
 [b]Mod musi mieć każdy gracz (ta sama wersja). Host wybiera „Przeciw znajomym” w menu głównym gry (albo F7 w grze).[/b]
-[b]Otwarta beta (0.7.0):[/b] testowane z 2-4 graczami w sieci lokalnej. Gry przez zwykłe lobby Steam [b]jeszcze nie testowano[/b] - napiszcie w komentarzach, jak poszło.
+[b]Otwarta beta (0.8.0):[/b] testowane z 2-4 graczami w sieci lokalnej. Gry przez zwykłe lobby Steam [b]jeszcze nie testowano[/b] - napiszcie w komentarzach, jak poszło.
 
 Przyjaciele nie są już drużyną. Wszyscy zaczynają z tymi samymi pieniędzmi, a wzbogacić się można tylko wygrywając je od siebie nawzajem.
 [list]
-[*][b]14 pojedynków[/b] przy prawdziwym stole kasyna: rzut monetą, wyżej/niżej, blackjack, pojedynek na rewolwery, kości kłamcy, hold'em (2-6), warcaby, szachy, szybki strzał, reakcja, „złap kość”. Nowe: rzutki (301) i siłowanie na rękę - na razie w oknie pojedynku na ekranie, przedmioty 3D będą później.
+[*][b]14 pojedynków[/b] przy prawdziwym stole kasyna: rzut monetą, wyżej/niżej, blackjack, pojedynek na rewolwery, kości kłamcy, hold'em (2-6), warcaby, szachy, szybki strzał, reakcja, „złap kość”. Rzutki (301) - tarcza 3D na stole, rzutki wbijają się tam, gdzie trafiły, wynik na tabliczce obok; siłowanie na rękę - dwie splecione ręce na podstawce i pasek przewagi (nowe w 0.8.0).
 [*]Wyzwania (przyjmij / odmów / podbij), otwarte stoły, poker do 6 osób, trening z botami (3 poziomy).
-[*]Ruletka i craps przeciw kasynu, zakłady na wyścig kaczek i na pojedynki przyjaciół, turnieje, wydarzenia, kontrakty, osiągnięcia.
+[*]Ruletka i craps przeciw kasynu (ruletka kręci prawdziwym kołem stołu, nowość w 0.8.0), zakłady na wyścig kaczek i na pojedynki przyjaciół, turnieje, wydarzenia, kontrakty, osiągnięcia.
 [*]Lichwiarz i lombard (L), windykator zabiera organ albo przedmiot (przedmiot trafia do lombardu); ci, którzy odpadli, zostają duchami i obstawiają chwałę na żywych.
 [*]Prace dorywcze (skrzynie, sprzątanie, kelner), znaleziska, kradzież kijem kasyna (host może wyłączyć).
 [*]Domyślnie wygrywa najbogatszy po 2 dniach (host może ustawić więcej dni, wyścig do celu albo „ostatni w grze”).
