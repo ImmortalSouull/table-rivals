@@ -6,7 +6,7 @@ English | [Русский](README.ru.md) | [Polski](README.pl.md)
 > **Fan-made mod.** Not an official update of the game, and not made, endorsed or supported by TENSTACK or the
 > developers of Gamble With Your Friends.  
 > **Every player needs the mod** (the same version). **The host picks Versus in the game's main menu (or presses F7 in the game).**  
-> **Public beta (0.9.1):** tested with 2-4 players over a local network (LAN copies of the game). Playing through the
+> **Public beta (0.9.2):** tested with 2-4 players over a local network (LAN copies of the game). Playing through the
 > game's normal Steam lobby has **not been tested yet** - if you try it, please tell me how it went
 > ([issues](https://github.com/ImmortalSouull/table-rivals/issues) or the Nexus Mods comments).
 
@@ -15,7 +15,7 @@ win it from each other: duels at the casino's tables, open tables with a stake o
 side jobs and a debt collector who always comes back.
 
 ## Download
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.9.1.zip` (also on [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.9.2.zip` (also on [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
 This repository holds the documentation only; the mod is closed source.
 
 ## What's in it
@@ -88,6 +88,8 @@ Uninstall: run **uninstall.bat**.
   the author (Sentry): the error, the mod's own log lines, game / mod / Unity / BepInEx versions, host or client,
   player count, transport and scene. No player names, no chat, no IP addresses, no Steam ids.
   Turn it off with `send_reports = false` in `BepInEx\config\immortalsouull.tablerivals.cfg`.
+- When a newer version is out, the main menu and the Versus page say so. The mod asks GitHub for the version number once
+  per start and sends nothing about you; `check_updates = false` in the same file turns it off.
 - Problems: send `BepInEx\LogOutput.log` and `BepInEx\TableRivals\session.log`, and say what happened.
 
 ## License
