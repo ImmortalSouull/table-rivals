@@ -1,0 +1,5 @@
+0.9.1 - privacy of the error reports
+- Nothing personal in error reports any more, checked in the whole code with made-up players: names (Windows, PC, Steam, nicknames), IP addresses, Steam and other ids, mail addresses and folder paths are taken out of every text before it is sent.
+- No memory dumps are sent, and the report server no longer works out a city from the sender's address.
+- Reports still waiting on your PC from older versions are deleted, not sent.
+- Before this, a report after a game crash could hold the Windows user name. Please update; every player needs the same version.

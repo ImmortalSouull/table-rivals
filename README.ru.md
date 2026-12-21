@@ -6,7 +6,7 @@
 > **Фанатский мод.** Это не официальное обновление игры; TENSTACK и разработчики Gamble With Your Friends его не
 > делали, не одобряли и не поддерживают.  
 > **Мод нужен каждому игроку** (у всех одна версия). **Хост выбирает Versus в главном меню игры (или жмёт F7 в игре).**  
-> **Открытая бета (0.9.0):** проверено на 2-4 игроках по локальной сети (копии игры на одном ПК). Игру через обычное
+> **Открытая бета (0.9.1):** проверено на 2-4 игроках по локальной сети (копии игры на одном ПК). Игру через обычное
 > лобби Steam **ещё не проверяли** - если попробуете, напишите, как прошло
 > ([issues](https://github.com/ImmortalSouull/table-rivals/issues) или комментарии на Nexus Mods).
 
@@ -15,7 +15,7 @@
 всегда возвращается.
 
 ## Скачать
-[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.9.0.zip` (также на [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
+[Releases](https://github.com/ImmortalSouull/table-rivals/releases) -> `Table-Rivals-v0.9.1.zip` (также на [Nexus Mods](https://www.nexusmods.com/gamblewithyourfriends/mods/57)).
 В этом репозитории только документация; код мода закрыт.
 
 ## Что внутри
